@@ -1,0 +1,201 @@
+Order_ID,State,Region,Month,Age,Gender,Product_Category,Revenue
+1,Kerala,South,6,18,Female,Clothing,4873
+2,Maharashtra,West,5,41,Male,Electronics,3968
+3,Maharashtra,West,2,56,Female,Furniture,3397
+4,Gujarat,West,10,31,Male,Clothing,2663
+5,Karnataka,South,4,23,Male,Electronics,599
+6,Karnataka,South,2,47,Female,Furniture,923
+7,Karnataka,South,2,27,Female,Electronics,1214
+8,Kerala,South,8,53,Male,Furniture,1707
+9,Kerala,South,3,18,Male,Electronics,4122
+10,Karnataka,South,5,35,Female,Electronics,2141
+11,Maharashtra,West,11,49,Male,Clothing,4571
+12,Tamil Nadu,South,10,53,Male,Furniture,4687
+13,Karnataka,South,4,30,Female,Furniture,4680
+14,Delhi,North,5,24,Male,Electronics,1704
+15,Karnataka,South,5,53,Male,Clothing,4969
+16,Gujarat,West,1,23,Female,Electronics,4178
+17,Karnataka,South,2,54,Male,Electronics,2935
+18,Maharashtra,West,11,31,Male,Clothing,701
+19,Karnataka,South,11,61,Male,Furniture,1431
+20,Rajasthan,North,12,21,Male,Furniture,3287
+21,Kerala,South,2,45,Male,Clothing,4682
+22,Delhi,North,9,29,Male,Electronics,1652
+23,Rajasthan,North,4,64,Male,Electronics,2992
+24,Karnataka,South,9,20,Female,Furniture,3798
+25,Delhi,North,1,58,Male,Electronics,1934
+26,Maharashtra,West,9,21,Male,Clothing,4354
+27,Karnataka,South,5,21,Female,Electronics,3146
+28,Gujarat,West,10,63,Female,Electronics,2052
+29,Karnataka,South,6,64,Female,Electronics,1456
+30,Tamil Nadu,South,7,37,Female,Electronics,1428
+31,Kerala,South,12,24,Female,Clothing,2363
+32,Karnataka,South,9,33,Female,Furniture,4010
+33,Delhi,North,7,47,Female,Clothing,2410
+34,Kerala,South,9,42,Female,Furniture,2782
+35,Kerala,South,7,53,Male,Furniture,4281
+36,Delhi,North,1,29,Male,Electronics,1662
+37,Rajasthan,North,12,55,Female,Electronics,1123
+38,Karnataka,South,3,45,Female,Clothing,3211
+39,Gujarat,West,4,64,Male,Clothing,3095
+40,Tamil Nadu,South,10,59,Female,Furniture,1230
+41,Maharashtra,West,4,49,Female,Furniture,4111
+42,Gujarat,West,8,57,Female,Clothing,3616
+43,Maharashtra,West,3,42,Female,Clothing,2292
+44,Delhi,North,3,23,Male,Clothing,636
+45,Gujarat,West,2,35,Male,Electronics,3919
+46,Karnataka,South,5,54,Male,Clothing,4919
+47,Kerala,South,4,48,Female,Clothing,3861
+48,Maharashtra,West,2,47,Male,Clothing,3062
+49,Gujarat,West,6,30,Male,Clothing,3313
+50,Maharashtra,West,12,39,Female,Furniture,3986
+51,Tamil Nadu,South,7,25,Male,Electronics,933
+52,Tamil Nadu,South,6,27,Female,Furniture,829
+53,Kerala,South,12,35,Female,Furniture,4468
+54,Rajasthan,North,1,60,Male,Furniture,1719
+55,Delhi,North,9,45,Female,Furniture,660
+56,Delhi,North,9,25,Female,Clothing,2408
+57,Karnataka,South,12,46,Male,Clothing,4354
+58,Rajasthan,North,5,36,Male,Furniture,1095
+59,Karnataka,South,6,18,Male,Clothing,1528
+60,Kerala,South,11,28,Male,Furniture,3791
+61,Delhi,North,4,59,Male,Clothing,937
+62,Maharashtra,West,12,36,Female,Clothing,3898
+63,Maharashtra,West,6,48,Female,Electronics,2190
+64,Kerala,South,4,60,Female,Electronics,2305
+65,Tamil Nadu,South,7,56,Female,Electronics,2540
+66,Karnataka,South,9,40,Male,Clothing,4311
+67,Rajasthan,North,2,25,Male,Clothing,4996
+68,Karnataka,South,3,63,Female,Electronics,1528
+69,Kerala,South,2,41,Male,Furniture,653
+70,Kerala,South,2,55,Female,Clothing,3477
+71,Delhi,North,6,40,Male,Clothing,3557
+72,Tamil Nadu,South,7,18,Female,Electronics,4293
+73,Kerala,South,6,21,Male,Furniture,1077
+74,Kerala,South,5,22,Male,Electronics,2467
+75,Maharashtra,West,9,48,Female,Electronics,3002
+76,Tamil Nadu,South,12,53,Female,Electronics,3941
+77,Maharashtra,West,3,51,Female,Electronics,4398
+78,Tamil Nadu,South,2,18,Female,Electronics,1198
+79,Kerala,South,4,23,Male,Furniture,4622
+80,Karnataka,South,9,63,Female,Clothing,697
+81,Tamil Nadu,South,8,48,Male,Furniture,1659
+82,Delhi,North,6,45,Male,Furniture,2875
+83,Delhi,North,1,23,Female,Furniture,2503
+84,Gujarat,West,6,46,Male,Furniture,500
+85,Karnataka,South,4,56,Female,Furniture,3047
+86,Maharashtra,West,12,41,Male,Furniture,3687
+87,Rajasthan,North,2,62,Female,Clothing,2721
+88,Tamil Nadu,South,5,47,Female,Clothing,2967
+89,Maharashtra,West,5,63,Female,Electronics,4445
+90,Rajasthan,North,5,31,Male,Clothing,1238
+91,Delhi,North,10,44,Female,Furniture,960
+92,Maharashtra,West,11,56,Male,Electronics,1968
+93,Maharashtra,West,9,18,Male,Clothing,4923
+94,Rajasthan,North,7,63,Female,Furniture,3487
+95,Maharashtra,West,8,46,Female,Clothing,3408
+96,Rajasthan,North,6,45,Male,Electronics,2963
+97,Gujarat,West,3,64,Female,Furniture,4245
+98,Kerala,South,1,59,Male,Furniture,2673
+99,Maharashtra,West,1,44,Female,Electronics,4917
+100,Karnataka,South,6,42,Male,Electronics,3810
+101,Gujarat,West,12,37,Male,Furniture,1402
+102,Kerala,South,4,24,Male,Electronics,4186
+103,Gujarat,West,12,23,Female,Clothing,600
+104,Rajasthan,North,6,49,Female,Clothing,1805
+105,Gujarat,West,6,40,Male,Clothing,1506
+106,Gujarat,West,2,23,Male,Electronics,3918
+107,Maharashtra,West,12,32,Male,Electronics,3705
+108,Delhi,North,11,21,Male,Furniture,1837
+109,Delhi,North,10,21,Female,Furniture,4422
+110,Gujarat,West,11,22,Female,Clothing,947
+111,Rajasthan,North,9,21,Female,Electronics,4760
+112,Maharashtra,West,2,42,Female,Furniture,1253
+113,Gujarat,West,12,64,Male,Electronics,3187
+114,Tamil Nadu,South,2,47,Male,Furniture,2338
+115,Rajasthan,North,1,52,Female,Electronics,3746
+116,Maharashtra,West,12,59,Male,Electronics,3904
+117,Rajasthan,North,10,36,Male,Electronics,3648
+118,Gujarat,West,5,63,Male,Clothing,2502
+119,Delhi,North,2,25,Male,Clothing,4578
+120,Gujarat,West,4,28,Male,Furniture,3893
+121,Kerala,South,1,60,Male,Electronics,1934
+122,Kerala,South,1,20,Male,Clothing,3944
+123,Kerala,South,10,43,Male,Clothing,1112
+124,Maharashtra,West,5,59,Male,Electronics,2773
+125,Gujarat,West,8,50,Male,Clothing,1422
+126,Delhi,North,10,42,Male,Electronics,2108
+127,Maharashtra,West,10,42,Female,Furniture,784
+128,Karnataka,South,3,21,Male,Clothing,3370
+129,Karnataka,South,11,21,Male,Clothing,4538
+130,Delhi,North,3,56,Male,Furniture,2676
+131,Kerala,South,10,20,Female,Electronics,2307
+132,Rajasthan,North,2,41,Male,Clothing,4341
+133,Maharashtra,West,7,24,Male,Furniture,4927
+134,Maharashtra,West,6,20,Male,Clothing,1127
+135,Karnataka,South,6,61,Female,Furniture,2880
+136,Kerala,South,6,36,Female,Clothing,722
+137,Kerala,South,10,39,Male,Electronics,4132
+138,Karnataka,South,11,48,Female,Clothing,3609
+139,Delhi,North,2,49,Male,Electronics,562
+140,Maharashtra,West,1,47,Male,Furniture,903
+141,Gujarat,West,5,37,Female,Electronics,2297
+142,Kerala,South,11,37,Male,Furniture,1659
+143,Kerala,South,1,47,Male,Furniture,4215
+144,Gujarat,West,4,34,Male,Clothing,616
+145,Gujarat,West,9,35,Female,Clothing,4093
+146,Kerala,South,7,32,Female,Electronics,3460
+147,Kerala,South,8,41,Female,Furniture,507
+148,Gujarat,West,7,52,Male,Furniture,2116
+149,Delhi,North,3,29,Female,Furniture,4571
+150,Rajasthan,North,11,52,Male,Clothing,937
+151,Gujarat,West,6,37,Female,Electronics,2245
+152,Gujarat,West,5,19,Female,Clothing,4826
+153,Karnataka,South,9,40,Male,Electronics,3134
+154,Delhi,North,4,40,Male,Clothing,2129
+155,Tamil Nadu,South,9,35,Female,Electronics,3038
+156,Rajasthan,North,2,48,Male,Clothing,4978
+157,Karnataka,South,1,53,Female,Clothing,1008
+158,Tamil Nadu,South,8,26,Male,Clothing,2995
+159,Maharashtra,West,10,43,Male,Electronics,2027
+160,Gujarat,West,10,35,Male,Electronics,3615
+161,Rajasthan,North,6,37,Female,Furniture,3937
+162,Delhi,North,12,51,Female,Furniture,1060
+163,Rajasthan,North,1,54,Male,Clothing,3062
+164,Karnataka,South,11,23,Male,Furniture,1112
+165,Tamil Nadu,South,6,54,Female,Clothing,4247
+166,Karnataka,South,2,33,Male,Furniture,1789
+167,Kerala,South,2,42,Male,Furniture,4471
+168,Gujarat,West,12,31,Male,Clothing,1678
+169,Rajasthan,North,3,39,Male,Furniture,2989
+170,Tamil Nadu,South,6,43,Male,Clothing,683
+171,Kerala,South,5,52,Female,Furniture,2786
+172,Delhi,North,1,29,Female,Clothing,2849
+173,Rajasthan,North,10,42,Female,Furniture,4647
+174,Karnataka,South,8,44,Female,Furniture,1145
+175,Tamil Nadu,South,8,33,Male,Electronics,3239
+176,Rajasthan,North,10,47,Female,Clothing,895
+177,Delhi,North,11,42,Female,Electronics,3689
+178,Delhi,North,7,47,Male,Furniture,4557
+179,Kerala,South,4,55,Female,Clothing,1602
+180,Delhi,North,10,29,Male,Electronics,3183
+181,Delhi,North,2,36,Female,Electronics,948
+182,Gujarat,West,9,27,Male,Furniture,3967
+183,Kerala,South,6,35,Female,Furniture,3020
+184,Gujarat,West,11,39,Male,Clothing,1791
+185,Tamil Nadu,South,8,29,Male,Clothing,3570
+186,Karnataka,South,2,34,Female,Clothing,2010
+187,Karnataka,South,9,31,Male,Furniture,1940
+188,Kerala,South,7,18,Female,Clothing,3968
+189,Gujarat,West,11,59,Male,Furniture,4306
+190,Delhi,North,1,18,Female,Furniture,863
+191,Delhi,North,3,36,Female,Furniture,1411
+192,Kerala,South,8,45,Male,Clothing,3374
+193,Karnataka,South,3,32,Male,Electronics,3872
+194,Delhi,North,6,45,Male,Clothing,2123
+195,Delhi,North,3,22,Male,Clothing,2597
+196,Tamil Nadu,South,8,34,Female,Furniture,2276
+197,Maharashtra,West,2,38,Male,Electronics,736
+198,Rajasthan,North,11,52,Male,Furniture,3562
+199,Gujarat,West,3,50,Male,Electronics,1111
+200,Tamil Nadu,South,10,57,Female,Electronics,2174
